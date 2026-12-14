@@ -1,0 +1,393 @@
+[{
+  "id": "_meta",
+  "name": "Werewolf in BOTC🧑‍🌾🐺🤡🐍🔪",
+  "author": "Steef",
+  "logo": "Image (Werewolf Logo)",
+  "hideTitle": false,
+  "background": "Image (Village Background)",
+  "almanac": "Image (Almanac Link or PDF)",
+
+  "firstNight": [
+    "dusk",
+    "Cupido.C",
+    "WolfPack",
+    "MarionetteWolf.C",
+    "AlphaWolf.C",
+    "WolfPoisoner.C",
+    "Pyromaniac.C",
+    "WolfSeer.C",
+    "AuraSeer.C",
+    "Seer.C",
+    "Detective.C",
+    "Oracle.C",
+    "dawn"
+  ],
+
+  "otherNight": [
+    "dusk",
+    "WolfPoisoner.C",
+    "Docter.C",
+    "WolfSeer.C",
+    "MarionetteWolf.C",
+    "WolfPack",
+    "SerialKiller.C",
+    "Pyromaniac.C",
+    "Hexer.C",
+    "WolfShaman.C",
+    "Undertaker.C",
+    "AuraSeer.C",
+    "Seer.C",
+    "Detective.C",
+    "Cursed.C",
+    "Oracle.C",
+    "dawn",
+    "AngryMan.C"
+  ],
+
+"bootlegger": [
+  "Version 0 (testing / crafting phase). Placeholder images art by Britt",
+  "TEAMS: Characters have associated Teams. Townsfolk🧑‍🌾, Werewolves🐺, Chaos🤡, Traitor🐍 or Murderer🔪. You play for that Team.",
+  "AURAS: Characters have associated Auras. Good🟢, Neutral🟡 or Evil🔴.",
+  "WIN CONDITIONS: Townsfolk🧑‍🌾, Werewolves🐺 and Traitor🐍 win by being the only team left alive. Chaos🤡 does not count as a team for this. Murderer🔪 wins if they are among the final 2 living players. Chaos🤡 wins by completing their objective."
+]
+},
+{
+  "id": "villager.c",
+  "name": "Villager",
+  "image": ["https://wiki.bloodontheclocktower.com/images/f/fe/Icon_farmer.png"],
+  "team": "townsfolk",
+  "ability": "🧑‍🌾🟢You have no ability. Duplicates could be present.",
+  "special": [
+    {
+      "type": "selection",
+      "name": "bag-duplicate"
+    }
+  ]
+},
+{
+  "id": "AuraSeer.C",
+  "name": "Aura Seer",
+  "image": [ "https://media.discordapp.net/attachments/1210890081871855626/1579438742429765642/IMG_0397.png?ex=6b17d674&is=6b1684f4&hm=436a9efa23a66236ea1b6583867ab2c826e8f44b5fb3662e3bad8e6619b1e269&format=webp&quality=lossless&width=1536&height=1536"
+  ],
+  "team": "townsfolk",
+  "ability": "🧑‍🌾🟢Each night, choose an alive player: learn their Aura (🟢🟡🔴).",
+  "firstNightReminder": "Choose a player. Show Good🟢, Neutral🟡 or Evil🔴.",
+  "otherNightReminder": "Choose a player. Show Good🟢, Neutral🟡 or Evil🔴."
+},
+{
+  "id": "Seer.C",
+  "name": "Seer",
+  "image": [
+    "https://media.discordapp.net/attachments/1210890081871855626/1579438742429765642/IMG_0397.png?ex=6b17d674&is=6b1684f4&hm=436a9efa23a66236ea1b6583867ab2c826e8f44b5fb3662e3bad8e6619b1e269&format=webp&quality=lossless&width=1536&height=1536"
+  ],
+  "team": "townsfolk",
+  "ability": "🧑‍🌾🟢Each night, choose an alive player: learn their Character",
+  "firstNightReminder": "Choose a player. Show their Character token.",
+  "otherNightReminder": "Choose a player. Show their Character token."
+},
+{
+  "id": "Docter.C",
+  "name": "Docter",
+  "image": ["https://wiki.bloodontheclocktower.com/images/2/26/Icon_amnesiac.png"],
+  "team": "townsfolk",
+  "ability": "🧑‍🌾🟢Each night*, choose a player (not yourself): they cannot die tonight.",
+  "otherNightReminder": "Choose a player (not yourself). They cannot die tonight.",
+  "reminders": [
+    "Protected"
+  ]
+},
+{
+  "id": "Hunter.C",
+  "name": "Hunter",
+  "image": ["https://wiki.bloodontheclocktower.com/images/2/26/Icon_amnesiac.png"],
+  "team": "townsfolk",
+  "ability": "🧑‍🌾🟢When you die during the day, choose a player; They die."
+},
+{
+  "id": "Detective.C",
+  "name": "Detective",
+  "image": [
+    "https://wiki.bloodontheclocktower.com/images/2/26/Icon_amnesiac.png"
+  ],
+  "team": "townsfolk",
+  "ability": "🧑‍🌾🟢Each night, choose 2 alive players (not yourself): learn whether they are on the same Team.",
+  "firstNightReminder": "Choose 2 alive players (not yourself). Answer YES if they are on the same Team, otherwise NO.",
+  "otherNightReminder": "Choose 2 alive players (not yourself). Answer YES if they are on the same Team, otherwise NO."
+},
+{
+  "id": "Hexer.C",
+  "name": "Hexer",
+  "image": ["https://wiki.bloodontheclocktower.com/images/2/26/Icon_amnesiac.png"],
+  "team": "townsfolk",
+  "ability": "🧑‍🌾🟡Once per game, at night*, choose a player: they die.",
+  "otherNightReminder": "If the Witch has not used their ability, they may choose a player to die.",
+  "reminders": [
+    "No Ability",
+    "Dead by Witch"
+  ]
+},
+{
+    "id": "AngryMan.C",
+    "image": "https://wiki.bloodontheclocktower.com/images/2/26/Icon_amnesiac.png",
+    "reminders": [
+      "2 Votes"
+    ],
+    "name": "Angry Man",
+    "team": "townsfolk",
+    "ability": "🧑‍🌾🔴Your vote counts as 2 while among the final 3 living players.",
+    "otherNightReminder": "If among the final 3 players add the 2 Votes token.",
+    "flavor": "Stfu",
+    "special": [
+      {
+        "name": "multiplier",
+        "type": "vote",
+        "value": "2"
+      }
+    ]
+  },
+{
+    "id": "Cursed.C",
+    "name": "Cursed",
+    "image": "https://wiki.bloodontheclocktower.com/images/2/26/Icon_amnesiac.png",
+    "team": "townsfolk",
+    "ability": "🧑‍🌾🟡First time your attacked by Werewolves; dont die, become the Character 🐺🔴Werewolf and join Team Werewolf🐺",
+    "flavor": "I shaved recently im not THAT hairy.",
+    "otherNightReminder": "If the player has been attacked by the Werewolves; Wake them to tell them they are now the Character 🐺🔴Werewolf and are part of Team Werewolf🐺",
+    "reminders": [
+    "Becoming Werewolf"
+    ]
+  },
+{
+  "id": "Mayor.C",
+  "name": "Mayor",
+  "image": "https://wiki.bloodontheclocktower.com/images/a/a1/Icon_mayor.png",
+  "team": "townsfolk",
+  "ability": "🧑‍🌾🟢If only 3 players live & no execution occurs, your Team wins. If you die at night, another player might die instead."
+},
+{
+  "id": "Undertaker.C",
+  "name": "Undertaker",
+  "image": "https://wiki.bloodontheclocktower.com/images/0/05/Icon_undertaker.png",
+  "team": "townsfolk",
+  "ability": "🧑‍🌾🟢Each night*, you learn which Character died by execution today.",
+  "otherNightReminder": "Show the Character of the executed player."
+},
+{
+  "id": "Oracle.C",
+  "name": "Oracle",
+  "image": "https://wiki.bloodontheclocktower.com/images/b/bb/Icon_oracle.png",
+  "team": "townsfolk",
+  "ability": "🧑‍🌾🟢Each night*, learn how many dead players have Evil Aura🔴. Murderer🔪 counts as Evil Aura🔴 for this ability.",
+  "otherNightReminder": "Show how many dead players have Evil Aura🔴. Murderer🔪 counts as Evil Aura🔴 for this ability.",
+  "reminders": [
+    "Evil to Oracle🔴"
+    ]
+},
+{
+  "id": "Jester.C",
+  "name": "Jester",
+  "image": ["https://cdn.discordapp.com/attachments/1210890081871855626/1579424873543901224/ElevenLabs_Transparent_background_2.png?ex=6b17c98a&is=6b16780a&hm=0880d03ea9abb762e1ac3c57774e6b64091abe598614b7b523049b8655030aea&"],
+  "team": "outsider",
+  "ability": "🤡🟡If executed, your team wins."
+},
+{
+  "id": "Cupido.C",
+  "name": "Cupido",
+  "image": ["https://cdn.discordapp.com/attachments/1210890081871855626/1579424454210093218/ElevenLabs_Transparent_background_1.png?ex=6b17c926&is=6b1677a6&hm=4506e6ec43990c3f13cd9ab9072a9ef5fa3f7c975fc10e80a72de5e47522fec5&"],
+  "team": "outsider",
+  "ability": "🐍🟡On the first night, choose 2 players. They become a 💚Couple🐍 and join Team Traitor🐍.",
+  "firstNightReminder": "Choose 2 players. Mark them as a 💚Couple🐍 and change their team to Traitor🐍.",
+  "reminders": [
+    "💚Couple🐍",
+    "💚Couple🐍"
+
+  ]
+},
+{
+  "id": "SerialKiller.C",
+  "name": "Serial Killer",
+  "image": ["https://media.discordapp.net/attachments/1210890081871855626/1579850740023824415/Icon_38135_591px_1.png?ex=6b195628&is=6b1804a8&hm=86c70f345cbeaa31d32cd74f4fd3c538f5e0bb534d385d78dd0d17f1ec54d13e&format=webp&quality=lossless", "https://media.discordapp.net/attachments/1210890081871855626/1579851190336753664/Icon_38135_591px_2.png?ex=6b195693&is=6b180513&hm=d1108b98b583ae09706c0e8ffee1285a618a7306de352a1e2025011e8d45712f&format=webp&quality=lossless"],
+  "team": "demon",
+  "ability": "🔪🟡Each night*, choose a player: they die.",
+  "firstNightReminder": "Choose a player. They die.",
+  "otherNightReminder": "Choose a player. They die.",
+  "reminders": [
+    "Dead by SK"
+  ]
+},
+{
+  "id": "Pyromaniac.C",
+  "name": "Pyromaniac",
+  "image": ["https://media.discordapp.net/attachments/1210890081871855626/1578747412053360742/image.png?ex=6b15529a&is=6b14011a&hm=b12edd604ecd779847960353ea04564764f06e753b06e57224d8b932809387e4&format=webp&quality=lossless"],
+  "team": "demon",
+  "ability": "🔪🟡Each night, choose 2 players: they become Doused OR kill all Doused players.",
+  "firstNightReminder": "Choose 2 players: they become Doused OR kill all Doused players.",
+  "otherNightReminder": "Choose 2 players: they become Doused OR kill all Doused players.",
+  "reminders": [
+    "Doused",
+    "Doused",
+    "Doused",
+    "Doused",
+    "Doused",
+    "Doused",
+    "Doused",
+    "Doused",
+    "Doused",
+    "Doused",
+    "Doused",
+    "Doused",
+    "Doused",
+    "Doused",
+    "Doused",
+    "Doused",
+    "Kill all Doused" ],
+  "special": [
+  {
+    "type": "signal",
+    "name": "card",
+    "value": "Pick 2 players to get Doused OR Ignite all Doused players."
+  },
+  {
+    "type": "signal",
+    "name": "player",
+    "value": "Ignite"
+  }
+]
+},
+{
+  "id": "normalww.c",
+  "name": "Werewolf",
+  "image": ["https://cdn.discordapp.com/attachments/1210890081871855626/1578746691018821754/RedWWpng.png?ex=6b1551ee&is=6b14006e&hm=961a171cca94f9607ee41ba80f838f64ccee8934095fbe2d21414d1a94344b02&"],
+  "team": "minion",
+  "ability": "🐺🔴You have no ability. Duplicates could be present.",
+  "special": [
+    {
+      "type": "selection",
+      "name": "bag-duplicate"
+    }
+  ]
+},
+{
+  "id": "Wolfseer.C",
+  "name": "Wolf Seer",
+  "image": ["https://cdn.discordapp.com/attachments/1210890081871855626/1578746691018821754/RedWWpng.png?ex=6b1551ee&is=6b14006e&hm=961a171cca94f9607ee41ba80f838f64ccee8934095fbe2d21414d1a94344b02&"],
+  "team": "minion",
+  "ability": "🐺🟢Each night, choose an alive player: learn their Character. Lose this ability if your the last Werewolf and gain Evil Aura🔴.",
+  "firstNightReminder": "Choose an alive player. Show their Character token",
+  "otherNightReminder": "Choose an alive player. Show their Character token",
+  "reminders": [
+    "Ability Lost🔴"
+  ]
+},
+{
+  "id": "MarionetteWolf.C",
+  "name": "Marionette Wolf",
+  "image": ["https://cdn.discordapp.com/attachments/1210890081871855626/1578746691018821754/RedWWpng.png?ex=6b1551ee&is=6b14006e&hm=961a171cca94f9607ee41ba80f838f64ccee8934095fbe2d21414d1a94344b02&"],
+  "team": "minion",
+  "ability": "🐺🟡You think you are a Townsfolk Character, but you are not. Your Werewolf neighbours knows who you are. Lose this ability if your the last Werewolf. [You neighbor a Werewolf]",
+  "firstNightReminder": "Wake up their Werewolf neighbours to show who the Marionette Wolf is.",
+  "otherNightReminder": "If their the last Werewolf; wake them up an tell them.",
+  "reminders": [
+    "Marionette Wolf"
+  ],
+  "special": [
+  {
+    "type": "reveal",
+    "name": "replace-character"
+  },
+  {
+    "type": "selection",
+    "name": "bag-disabled"
+  }
+]
+},
+{
+  "id": "WolfPoisoner.C",
+  "name": "Poisoner Wolf",
+  "image": ["https://cdn.discordapp.com/attachments/1210890081871855626/1578746691018821754/RedWWpng.png?ex=6b1551ee&is=6b14006e&hm=961a171cca94f9607ee41ba80f838f64ccee8934095fbe2d21414d1a94344b02&"],
+  "team": "minion",
+  "ability": "🐺🟡Each night, choose a player: they are Poisoned tonight.",
+  "firstNightReminder": "Choose a player. They are Poisoned tonight.",
+  "otherNightReminder": "Choose a player. They are Poisoned tonight.",
+  "reminders": [
+    "Poisoned"
+  ]
+},
+{
+  "id": "WolfShaman.C",
+  "name": "Wolf Shaman",
+  "image": ["https://cdn.discordapp.com/attachments/1210890081871855626/1578746691018821754/RedWWpng.png?ex=6b1551ee&is=6b14006e&hm=961a171cca94f9607ee41ba80f838f64ccee8934095fbe2d21414d1a94344b02&"],
+  "team": "minion",
+  "ability": "🐺🔴Each night*, choose a player: they look like a [Wolf Shaman🐺🔴] to other roles tonight.",
+  "firstNightReminder": "Choose a player. They look like a [Wolf Shaman🐺🔴] to other roles tonight.",
+  "otherNightReminder": "Choose a player. They look like a [Wolf Shaman🐺🔴] to other roles tonight.",
+  "reminders": [
+    "Wolf Shaman🐺🔴"
+  ]
+},
+{
+  "id": "AlphaWolf.C",
+  "name": "Alpha Wolf",
+  "image": ["https://cdn.discordapp.com/attachments/1210890081871855626/1578746691018821754/RedWWpng.png?ex=6b1551ee&is=6b14006e&hm=961a171cca94f9607ee41ba80f838f64ccee8934095fbe2d21414d1a94344b02&"],
+  "team": "minion",
+  "ability": "🐺🔴You cannot die from the Murderers ability. The Murderer learns who you are [Setup]",
+  "firstNightReminder": "Wake the Murderer🔪 if there in play and point to the Alpha Wolf🐺🔴."
+},
+{
+  "id": "Veterinarian.WIP",
+  "name": "Veterinarian WIP",
+  "team": "traveler",
+  "ability": "🧑‍🌾/🐺🟢Each night*, learn who died this night. Once per game; Choose one dead player: they live instead.",
+  "flavor": "A skilled healer can even mend wounds from tooth and claw."
+},
+{
+  "id": "WolfPack",
+  "name": "Wolf Pack🐺",
+  "image": ["https://cdn.discordapp.com/attachments/1210890081871855626/1578746691018821754/RedWWpng.png?ex=6b1551ee&is=6b14006e&hm=961a171cca94f9607ee41ba80f838f64ccee8934095fbe2d21414d1a94344b02&"],
+  "team": "fabled",
+  "ability": "On the first night, all Werewolves🐺 learn each other. Each night*, every living Werewolf🐺 chooses a player. The most chosen player dies. Ties kill nobody.",
+  "firstNightReminder": "Wake all living Werewolves🐺. They learn each other.",
+  "otherNightReminder": "All living Werewolves🐺 point to a player. The most chosen player dies. Ties kill nobody.",
+  "special": [
+    {
+      "type": "ability",
+      "name": "pointing",
+      "time": "night",
+      "global": "minion"
+    }
+  ],
+  "reminders": [
+    "Dead by Pack"
+  ]
+},
+{
+  "id": "Immunity",
+  "name": "Immunity",
+  "image": "https://wiki.bloodontheclocktower.com/images/2/20/Icon_boomdandy.png",
+  "team": "fabled",
+  "ability": "Murderer🔪 can't die from de Werewolves🐺.",
+  "flavor": "We have a deal.",
+  "setup": true
+},
+{
+  "id": "Hangman",
+  "name": "Hangman",
+  "team": "fabled",
+  "ability": "An execution must occur each day if more than 4 players are alive. Day 1 is an exeption.",
+  "flavor": "The gallows never stand empty for long."
+},
+{
+  "id": "gameterms",
+  "name": "Game Terms",
+  "team": "fabled",
+  "ability": "💚COUPLE🐍: If one member of a Couple dies for any reason, the other dies as well, even if they otherwise could not. A Couple always knows each other. DOUSED: Players picked by the Pyromaniac.",
+  "flavor": "More rules? Nah, just some explanation."
+},
+{
+  "id": "SetupInfo",
+  "name": "Setup Info",
+  "team": "loric",
+  "ability": "8: 5🧑‍🌾 2🐺 1🤡 |9: 6🧑‍🌾 2🐺 1🤡 |10: 6🧑‍🌾 3🐺 1🤡 |11: 7🧑‍🌾 3🐺 1🤡 |12: 7🧑‍🌾 3🐺 1🤡 1🔪 |13: 8🧑‍🌾 3🐺 1🤡 1🔪 |14: 8🧑‍🌾 3🐺 1🤡 1🐍 1🔪 |15: 9🧑‍🌾 3🐺 1🤡 1🐍 1🔪 |16: 9🧑‍🌾 4🐺 1🤡 1🐍 1🔪. | Story Teller can change this but this is a rough estimate."
+},
+"gardener"
+]
