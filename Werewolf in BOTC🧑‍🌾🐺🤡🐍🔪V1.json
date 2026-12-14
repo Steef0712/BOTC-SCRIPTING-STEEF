@@ -106,9 +106,7 @@
 {
   "id": "Detective.C",
   "name": "Detective",
-  "image": [
-    "https://wiki.bloodontheclocktower.com/images/2/26/Icon_amnesiac.png"
-  ],
+  "image": [ "https://wiki.bloodontheclocktower.com/images/2/26/Icon_amnesiac.png"],
   "team": "townsfolk",
   "ability": "🧑‍🌾🟢Each night, choose 2 alive players (not yourself): learn whether they are on the same Team.",
   "firstNightReminder": "Choose 2 alive players (not yourself). Answer YES if they are on the same Team, otherwise NO.",
@@ -186,14 +184,14 @@
 {
   "id": "Jester.C",
   "name": "Jester",
-  "image": ["https://cdn.discordapp.com/attachments/1210890081871855626/1579424873543901224/ElevenLabs_Transparent_background_2.png?ex=6b17c98a&is=6b16780a&hm=0880d03ea9abb762e1ac3c57774e6b64091abe598614b7b523049b8655030aea&"],
+  "image": ["https://raw.githubusercontent.com/Steef0712/BOTC-SCRIPTING-STEEF/main/custom%20images/pink_amni.png"],
   "team": "outsider",
   "ability": "🤡🟡If executed, your team wins."
 },
 {
   "id": "Cupido.C",
   "name": "Cupido",
-  "image": ["https://cdn.discordapp.com/attachments/1210890081871855626/1579424454210093218/ElevenLabs_Transparent_background_1.png?ex=6b17c926&is=6b1677a6&hm=4506e6ec43990c3f13cd9ab9072a9ef5fa3f7c975fc10e80a72de5e47522fec5&"],
+  "image": ["https://raw.githubusercontent.com/Steef0712/BOTC-SCRIPTING-STEEF/main/custom%20images/green_amni.png"],
   "team": "outsider",
   "ability": "🐍🟡On the first night, choose 2 players. They become a 💚Couple🐍 and join Team Traitor🐍.",
   "firstNightReminder": "Choose 2 players. Mark them as a 💚Couple🐍 and change their team to Traitor🐍.",
@@ -206,7 +204,7 @@
 {
   "id": "SerialKiller.C",
   "name": "Serial Killer",
-  "image": ["https://media.discordapp.net/attachments/1210890081871855626/1579850740023824415/Icon_38135_591px_1.png?ex=6b195628&is=6b1804a8&hm=86c70f345cbeaa31d32cd74f4fd3c538f5e0bb534d385d78dd0d17f1ec54d13e&format=webp&quality=lossless", "https://media.discordapp.net/attachments/1210890081871855626/1579851190336753664/Icon_38135_591px_2.png?ex=6b195693&is=6b180513&hm=d1108b98b583ae09706c0e8ffee1285a618a7306de352a1e2025011e8d45712f&format=webp&quality=lossless"],
+  "image": ["https://raw.githubusercontent.com/Steef0712/BOTC-SCRIPTING-STEEF/main/custom%20images/sk.png"],
   "team": "demon",
   "ability": "🔪🟡Each night*, choose a player: they die.",
   "firstNightReminder": "Choose a player. They die.",
@@ -218,7 +216,7 @@
 {
   "id": "Pyromaniac.C",
   "name": "Pyromaniac",
-  "image": ["https://media.discordapp.net/attachments/1210890081871855626/1578747412053360742/image.png?ex=6b15529a&is=6b14011a&hm=b12edd604ecd779847960353ea04564764f06e753b06e57224d8b932809387e4&format=webp&quality=lossless"],
+  "image": ["https://raw.githubusercontent.com/Steef0712/BOTC-SCRIPTING-STEEF/main/custom%20images/match.png"],
   "team": "demon",
   "ability": "🔪🟡Each night, choose 2 players: they become Doused OR kill all Doused players.",
   "firstNightReminder": "Choose 2 players: they become Doused OR kill all Doused players.",
@@ -257,7 +255,7 @@
 {
   "id": "normalww.c",
   "name": "Werewolf",
-  "image": ["https://cdn.discordapp.com/attachments/1210890081871855626/1578746691018821754/RedWWpng.png?ex=6b1551ee&is=6b14006e&hm=961a171cca94f9607ee41ba80f838f64ccee8934095fbe2d21414d1a94344b02&"],
+  "image": ["https://raw.githubusercontent.com/Steef0712/BOTC-SCRIPTING-STEEF/main/custom%20images/RedWWpng.png"],
   "team": "minion",
   "ability": "🐺🔴You have no ability. Duplicates could be present.",
   "special": [
@@ -270,7 +268,7 @@
 {
   "id": "Wolfseer.C",
   "name": "Wolf Seer",
-  "image": ["https://cdn.discordapp.com/attachments/1210890081871855626/1578746691018821754/RedWWpng.png?ex=6b1551ee&is=6b14006e&hm=961a171cca94f9607ee41ba80f838f64ccee8934095fbe2d21414d1a94344b02&"],
+  "image": ["https://raw.githubusercontent.com/Steef0712/BOTC-SCRIPTING-STEEF/main/custom%20images/RedWWpng.png"],
   "team": "minion",
   "ability": "🐺🟢Each night, choose an alive player: learn their Character. Lose this ability if your the last Werewolf and gain Evil Aura🔴.",
   "firstNightReminder": "Choose an alive player. Show their Character token",
@@ -282,7 +280,7 @@
 {
   "id": "MarionetteWolf.C",
   "name": "Marionette Wolf",
-  "image": ["https://cdn.discordapp.com/attachments/1210890081871855626/1578746691018821754/RedWWpng.png?ex=6b1551ee&is=6b14006e&hm=961a171cca94f9607ee41ba80f838f64ccee8934095fbe2d21414d1a94344b02&"],
+  "image": ["https://raw.githubusercontent.com/Steef0712/BOTC-SCRIPTING-STEEF/main/custom%20images/RedWWpng.png"],
   "team": "minion",
   "ability": "🐺🟡You think you are a Townsfolk Character, but you are not. Your Werewolf neighbours knows who you are. Lose this ability if your the last Werewolf. [You neighbor a Werewolf]",
   "firstNightReminder": "Wake up their Werewolf neighbours to show who the Marionette Wolf is.",
@@ -304,7 +302,7 @@
 {
   "id": "WolfPoisoner.C",
   "name": "Poisoner Wolf",
-  "image": ["https://cdn.discordapp.com/attachments/1210890081871855626/1578746691018821754/RedWWpng.png?ex=6b1551ee&is=6b14006e&hm=961a171cca94f9607ee41ba80f838f64ccee8934095fbe2d21414d1a94344b02&"],
+  "image": ["https://raw.githubusercontent.com/Steef0712/BOTC-SCRIPTING-STEEF/main/custom%20images/RedWWpng.png"],
   "team": "minion",
   "ability": "🐺🟡Each night, choose a player: they are Poisoned tonight.",
   "firstNightReminder": "Choose a player. They are Poisoned tonight.",
@@ -316,7 +314,7 @@
 {
   "id": "WolfShaman.C",
   "name": "Wolf Shaman",
-  "image": ["https://cdn.discordapp.com/attachments/1210890081871855626/1578746691018821754/RedWWpng.png?ex=6b1551ee&is=6b14006e&hm=961a171cca94f9607ee41ba80f838f64ccee8934095fbe2d21414d1a94344b02&"],
+  "image": ["https://raw.githubusercontent.com/Steef0712/BOTC-SCRIPTING-STEEF/main/custom%20images/RedWWpng.png"],
   "team": "minion",
   "ability": "🐺🔴Each night*, choose a player: they look like a [Wolf Shaman🐺🔴] to other roles tonight.",
   "firstNightReminder": "Choose a player. They look like a [Wolf Shaman🐺🔴] to other roles tonight.",
@@ -328,7 +326,7 @@
 {
   "id": "AlphaWolf.C",
   "name": "Alpha Wolf",
-  "image": ["https://cdn.discordapp.com/attachments/1210890081871855626/1578746691018821754/RedWWpng.png?ex=6b1551ee&is=6b14006e&hm=961a171cca94f9607ee41ba80f838f64ccee8934095fbe2d21414d1a94344b02&"],
+  "image": ["https://raw.githubusercontent.com/Steef0712/BOTC-SCRIPTING-STEEF/main/custom%20images/RedWWpng.png"],
   "team": "minion",
   "ability": "🐺🔴You cannot die from the Murderers ability. The Murderer learns who you are [Setup]",
   "firstNightReminder": "Wake the Murderer🔪 if there in play and point to the Alpha Wolf🐺🔴."
@@ -343,7 +341,7 @@
 {
   "id": "WolfPack",
   "name": "Wolf Pack🐺",
-  "image": ["https://cdn.discordapp.com/attachments/1210890081871855626/1578746691018821754/RedWWpng.png?ex=6b1551ee&is=6b14006e&hm=961a171cca94f9607ee41ba80f838f64ccee8934095fbe2d21414d1a94344b02&"],
+  "image": ["https://raw.githubusercontent.com/Steef0712/BOTC-SCRIPTING-STEEF/main/custom%20images/RedWWpng.png"],
   "team": "fabled",
   "ability": "On the first night, all Werewolves🐺 learn each other. Each night*, every living Werewolf🐺 chooses a player. The most chosen player dies. Ties kill nobody.",
   "firstNightReminder": "Wake all living Werewolves🐺. They learn each other.",
